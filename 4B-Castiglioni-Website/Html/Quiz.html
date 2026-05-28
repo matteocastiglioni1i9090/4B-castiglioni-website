@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz</title>
+
+    <link rel="stylesheet" href="../Css/quiz.css">
+
+</head>
+
+<body>
+
+<div id="header">
+
+    <div id="navbar">
+        <a href="Home.html">Home</a>
+        <a href="Game.html">Game</a>
+        <a href="History.html">History</a>
+        <a class="active" href="Quiz.html">Quiz</a>
+    </div>
+
+    <div id="title">
+        <h1>QUIZ</h1>
+        <h2>Gaming e gioco d'azzardo</h2>
+    </div>
+
+</div>
+
+<div id="content">
+
+    <div id="start">
+
+        <h2>Quiz Educazione Civica</h2>
+
+        <button onclick="iniziaQuiz()">
+            Inizia Quiz
+        </button>
+
+    </div>
+
+    <div id="quiz" style="display: none;">
+
+        <h3 id="numero"></h3>
+
+        <h2 id="domanda"></h2>
+
+        <button id="a" onclick="risposta(0)"></button>
+
+        <button id="b" onclick="risposta(1)"></button>
+
+        <button id="c" onclick="risposta(2)"></button>
+
+        <button id="d" onclick="risposta(3)"></button>
+
+    </div>
+
+</div>
+
+<div id="footer">
+
+    <p>Progetto di
+        <a href="mailto:matteo.castiglioni@salesiani.novara.it">
+            Matteo Castiglioni
+        </a><br>
+
+        Istituto Salesiano San Lorenzo,
+        Baluardo La Marmora 14,
+        2025/2026,
+        4B.<br>
+
+        <a href="https://www.salesianinovara.it">
+            Istituto Salesiano San Lorenzo
+        </a>
+    </p>
+
+</div>
+
+<script src="../Js/quiz.js"></script>
+
+</body>
+
+</html>

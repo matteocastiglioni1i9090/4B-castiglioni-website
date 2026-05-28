@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+
+    <link rel="stylesheet" href="../Css/game.css">
+</head>
+
+<body>
+
+    <div id="header">
+        <div id="navbar">
+            <a href="Home.html">Home</a>
+            <a href="Game.html" class="active">Game</a>
+            <a href="History.html">History</a>
+            <a href="Quiz.html">Quiz</a>
+        </div>
+
+        <div id="title">
+            <h1>TRIS</h1>
+            <h2>Gioco</h2>
+        </div>
+    </div>
+
+    <div id="content">
+        <p>
+            Questa è la pagina di gioco:
+            qui puoi provare a sfidare il computer in una partita a tris
+        </p>
+
+        <p id="turno">Turno: X</p>
+
+        <div id="board">
+            <button onclick="play(0,0)"></button>
+            <button onclick="play(0,1)"></button>
+            <button onclick="play(0,2)"></button>
+
+            <button onclick="play(1,0)"></button>
+            <button onclick="play(1,1)"></button>
+            <button onclick="play(1,2)"></button>
+
+            <button onclick="play(2,0)"></button>
+            <button onclick="play(2,1)"></button>
+            <button onclick="play(2,2)"></button>
+        </div>
+
+        <button id="reset" onclick="resetGame()">
+            Ricomincia partita
+        </button>
+
+    </div>
+
+    <div id="footer">
+        <p>
+            Progetto di
+            <a href="mailto:matteo.castiglioni@salesiani.novara.it">
+                Matteo Castiglioni
+            </a><br>
+            Istituto Salesiano San Lorenzo,
+            Baluardo La Marmora 14,
+            2025/2026, 4B.<br>
+
+            <a href="https://www.salesianinovara.it">
+                Istituto Salesiano San Lorenzo
+            </a>
+        </p>
+    </div>
+
+    <script src="../Js/game.js"></script>
+
+</body>
+
+</html>
